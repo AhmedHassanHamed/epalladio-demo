@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piece — Epalladio Art Workshop</title>
+<meta name="description" content="A handmade ceramic piece from Epalladio Art Workshop, Chania, Crete.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="images/web/logo.webp">
+</head>
+<body>
+<div class="announce">Handmade in Chania, Crete · Since 1984 · Free express shipping</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/web/logo.webp" alt="Epalladio Art Workshop">
+      <span>Epalladio</span>
+    </a>
+    <nav class="nav">
+      <a href="shop.html">Shop</a>
+      <a href="shop.html?cat=lamps">Oil lamps</a>
+      <a href="shop.html?cat=tableware">Tableware</a>
+      <a href="about.html">The workshop</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px">
+      <button class="menu-btn">Menu</button>
+      <a class="cart-link" href="cart.html">Bag <span class="cart-count" data-cart-count>0</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="pdp">
+  <div class="pdp">
+    <div class="gallery">
+      <div class="thumbs" id="thumbs"></div>
+      <div class="gallery-main"><img id="gallery-main" src="" alt=""></div>
+    </div>
+    <div class="pdp-info">
+      <p class="eyebrow" id="pdp-cat"></p>
+      <h1 id="pdp-name"></h1>
+      <div class="pdp-price" id="pdp-price"></div>
+      <p class="pdp-note">Handmade in Chania, Crete · free express shipping · food-safe glazes</p>
+      <div class="pdp-desc" id="pdp-desc"></div>
+      <div class="buy">
+        <div class="qty">
+          <button id="qty-minus" aria-label="Decrease quantity">−</button>
+          <input id="qty" value="1" readonly aria-label="Quantity">
+          <button id="qty-plus" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn block" id="add">Add to bag</button>
+      </div>
+      <div class="accordion">
+        <div class="acc-item open">
+          <button class="acc-btn">Details <span>+</span></button>
+          <div class="acc-body" id="pdp-details"></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Shipping <span>+</span></button>
+          <div class="acc-body"><ul>
+            <li>Free express shipping worldwide, US duties prepaid.</li>
+            <li>Dispatched from the workshop in Chania, Crete.</li>
+            <li>Each piece is packed by hand.</li>
+          </ul></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn">Care <span>+</span></button>
+          <div class="acc-body"><ul>
+            <li>Food-safe, lead-free glazes.</li>
+            <li>Dishwasher safe.</li>
+            <li>Oil lamps: fill with olive oil and use a cotton wick.</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section style="padding-bottom:96px">
+    <div class="section-head">
+      <h2 style="font-size:clamp(24px,2.4vw,32px)">You may also like</h2>
+      <a class="link-arrow" href="shop.html">All pieces</a>
+    </div>
+    <div class="grid" id="related"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span>Epalladio</span>
+        <p>Ceramic replicas of ancient Greek art, handmade in Chania, Crete, since 1984.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <a href="shop.html">All pieces</a>
+        <a href="shop.html?cat=lamps">Oil lamps</a>
+        <a href="shop.html?cat=tableware">Tableware</a>
+        <a href="shop.html?cat=drinkware">Pitchers &amp; cups</a>
+      </div>
+      <div>
+        <h4>Workshop</h4>
+        <a href="about.html">About</a>
+        <a href="about.html#craft">How it's made</a>
+        <a href="about.html#shipping">Shipping &amp; care</a>
+      </div>
+      <div>
+        <h4>Bag</h4>
+        <a href="cart.html">Your bag</a>
+        <a href="shop.html">Continue shopping</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="preview-note">Preview build · a proposed storefront for Epalladio Art Workshop. Not a live shop.</span>
+      <span class="credit">Design &amp; development — <a href="https://ahmedhassanhamed.github.io/AhmedHassanHamed/" target="_blank" rel="noopener">Ahmed Hassan</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
